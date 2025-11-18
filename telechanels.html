@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>VideoService</title>
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="logo">
+                <div class="sign">
+                    <img src="./images/sign.png" alt="sign" class="signImg">
+                </div>
+                <div class="logoText">
+                    Видеосервис
+                </div>
+            </div>
+            <div class="search">
+                <div class="find">
+                    <input type="text" class="findText" placeholder="Поиск...">
+                    <div class="findLine"></div>
+                </div>
+                <a href="#" class="searchBtn">Найти</a>
+            </div>
+            <button class="authBtn" id="open-modal-button">
+                Войти
+            </button>
+
+            <div id="my-modal" class="modal">
+                <div class="modal-content">
+                    <h2>Вход</h2>
+                    <form class="auth-form">
+                        <div class="find">
+                            <input type="text" id="login" name="login" placeholder="Логин">
+                            <div class="findLine"></div>
+                        </div>
+                        <div class="find">
+                            <input type="password" id="password" name="password" placeholder="Пароль">
+                            <div class="findLine"></div>
+                        </div>
+                        <div class="modalCheck">
+                                <input type="checkbox" class="wr-checkbox" id="wr" name="wr">
+                                <label for="wr"></label>
+                            <p>Запомнить</p>
+                        </div>  
+                    </form>
+                    <button type="submit" class="btn btn-primary">Войти</button>
+                </div>
+            </div>
+        </header>
+        <div class="navbar">
+            <a href="./index.html" class="filmInTele">Фильмы</a>
+            <div class="TeleNav">
+                <a href="#" class="telechanelsInTele">Телеканалы</a>
+                <div class="findLine"></div>
+            </div>
+        </div>
+        <section class="section programs">
+            <div class="programsCont">
+                <div class="program chanel1">
+                <div class="imgBlock">
+                    <img src="./images/1chanel.png" class="chanel1Img" alt="1chanel" width="49.23px" height="64px">
+                </div>
+                <div class="programText">
+                    <p class="programTitle">Первый канал</p>
+                    <div class="nowPr">
+                        <p>13:00</p>
+                        <p class="programma">Новости (с субтитрами)</p>
+                    </div>
+                    <div class="defPr">
+                        <p>14:00</p>
+                        <p class="programma">Давай поженимся</p>
+                    </div>
+                    <div class="defPr">
+                        <p>15:00</p>
+                        <p class="programma">Другие новости</p>
+                    </div>
+                </div>
+                </div>
+                <div class="program chanel2x2">
+                <div class="imgBlock">
+                    <img src="./images/2x2.png" alt="2x2" width="114px" height="49px">
+                </div>
+                <div class="programText">
+                    <p class="programTitle">2x2</p>
+                    <div class="nowPr">
+                        <p>13:00</p>
+                        <p class="programma">МУЛЬТ ТВ. Сезон 4, 7 серия</p>
+                    </div>
+                    <div class="defPr">
+                        <p>14:00</p>
+                        <p class="programma">ПОДОЗРИТЕЛЬНАЯ СОВА. Сезон 7, 7 серия</p>
+                    </div>
+                    <div class="defPr">
+                        <p>15:00</p>
+                        <p class="programma">БУРДАШЕВ. Сезон 1, 20 серия</p>
+                    </div>
+                </div>
+                </div>
+                <div class="program RBK">
+                <div class="imgBlock">
+                    <img src="./images/RBK.png" alt="rbk" width="54px" height="54px">
+                </div>
+                <div class="programText">
+                    <p class="programTitle">РБК</p>
+                    <div class="nowPr">
+                        <p>13:00</p>
+                        <p class="programma">ДЕНЬ. Горючая смесь: как бороться с суррогатом на АЗС</p>
+                    </div>
+                    <div class="defPr">
+                        <p>14:00</p>
+                        <p class="programma">ДЕНЬ. Главные темы</p>
+                    </div>
+                    <div class="defPr">
+                        <p>15:00</p>
+                        <p class="programma">Главные новости</p>
+                    </div>
+                </div>
+                </div>
+                <div class="program amedia">
+                <div class="imgBlock">
+                    <img src="./images/amedia.png" alt="amedia" width="64px" height="64px">
+                </div>
+                <div class="programText">
+                    <p class="programTitle">AMEDIA PREMIUM</p>
+                    <div class="nowPr">
+                        <p>13:00</p>
+                        <p class="programma">Клиент всегда мёртв</p>
+                    </div>
+                    <div class="defPr">
+                        <p>14:00</p>
+                        <p class="programma">Голодные игры: Сойка-пересмешница. Часть I</p>
+                    </div>
+                    <div class="defPr">
+                        <p>15:00</p>
+                        <p class="programma">Секс в большом городе</p>
+                    </div>
+                </div>
+                </div>
+                <div class="program chanel2x2 hidden">
+                <div class="imgBlock">
+                    <img src="./images/2x2.png" alt="2x2" width="114px" height="49px">
+                </div>
+                <div class="programText">
+                    <p class="programTitle">2x2</p>
+                    <div class="nowPr">
+                        <p>13:00</p>
+                        <p class="programma">МУЛЬТ ТВ. Сезон 4, 7 серия</p>
+                    </div>
+                    <div class="defPr">
+                        <p>14:00</p>
+                        <p class="programma">ПОДОЗРИТЕЛЬНАЯ СОВА. Сезон 7, 7 серия</p>
+                    </div>
+                    <div class="defPr">
+                        <p>15:00</p>
+                        <p class="programma">БУРДАШЕВ. Сезон 1, 20 серия</p>
+                    </div>
+                </div>
+                </div>
+                <div class="program RBK hidden">
+                <div class="imgBlock">
+                    <img src="./images/RBK.png" alt="rbk" width="54px" height="54px">
+                </div>
+                <div class="programText">
+                    <p class="programTitle">РБК</p>
+                    <div class="nowPr">
+                        <p>13:00</p>
+                        <p class="programma">ДЕНЬ. Горючая смесь: как бороться с суррогатом на АЗС</p>
+                    </div>
+                    <div class="defPr">
+                        <p>14:00</p>
+                        <p class="programma">ДЕНЬ. Главные темы</p>
+                    </div>
+                    <div class="defPr">
+                        <p>15:00</p>
+                        <p class="programma">Главные новости</p>
+                    </div>
+                </div>
+                </div>
+                <div class="program amedia hidden">
+                <div class="imgBlock">
+                    <img src="./images/amedia.png" alt="amedia" width="64px" height="64px">
+                </div>
+                <div class="programText">
+                    <p class="programTitle">AMEDIA PREMIUM</p>
+                    <div class="nowPr">
+                        <p>13:00</p>
+                        <p class="programma">Клиент всегда мёртв</p>
+                    </div>
+                    <div class="defPr">
+                        <p>14:00</p>
+                        <p class="programma">Голодные игры: Сойка-пересмешница. Часть I</p>
+                    </div>
+                    <div class="defPr">
+                        <p>15:00</p>
+                        <p class="programma">Секс в большом городе</p>
+                    </div>
+                </div>
+                </div>
+            </div>
+            
+        </section>
+    </div>
+        <footer class="footer">
+            <div class="footerCont">
+                <img src="./images/footerSign.png" alt="footerSign" class="footerSign">
+                <div class="footerText">
+                    <p class="fInfo">426057, Россия, Удмуртская Республика, г. Ижевск, ул. Карла Маркса, 246 (ДК «Металлург»)</p>
+                    <p class="fPhone">+7 (3412) 93-88-61, 43-29-29</p>
+                    <a href="#" class="fLink">htc-cs.ru</a>
+                </div>
+            </div>
+        </footer>
+    <script src="./script.js"></script>
+</body>
+</html>
